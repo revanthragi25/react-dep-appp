@@ -4,7 +4,7 @@ export default function App() {
   let [myData,setData]=useState([]);
   useEffect( ()=>{
    axios
-   .get("http://localhost:4002/products")
+   .get("https://react-dep-appp.onrender.com/products")
    .then ((res)=>{
     // console.log(data);
     setData(res.data);
